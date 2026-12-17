@@ -4,7 +4,8 @@ The NFC will take you to my website, codingcorner.dev. The PCB also shows my nam
 
 ## BOM
 
-something something
+**Total price**: $47.53
+
 
 ## Screenshots!!
 
